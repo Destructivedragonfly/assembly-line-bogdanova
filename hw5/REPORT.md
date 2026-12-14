@@ -202,3 +202,43 @@ sh run_workers.sh 127.0.0.1 5000
 ## Результаты работы программы
 
 Пример получаемых клиентом событий:
+
+```
+    Waiting for events...
+    inspector 2 connected
+    machine 0 connected
+    inspector 1 connected
+    inspector 0 connected
+    machine 1 connected
+    machine 3 connected
+    machine 2 connected
+    machine 4 connected
+    robot 0 connected
+    robot 2 connected
+    robot 1 connected
+    assembly 1 connected
+    assembly 0 connected
+    all participants are online
+    Line started; plan: 5 products
+    0.00 part 0 created
+    0.00 robot 0 takes part 0
+    0.26 part 1 created
+    0.26 robot 1 takes part 1
+    ...
+    ...
+    ...
+    27.31 part 23 ok
+    27.31 part 23 in buffer 2
+    27.67 part 15 -> machine 3
+    27.67 machine 3 starts part 15
+    28.25 product 5 done
+    end at 28.25
+    products 5/5
+    reason: plan completed
+    events 189
+    parts: used 15, scrapped 1, buffered 4, other 10
+    Line finished: produced 5 of 5
+    SERVER_STOP
+```
+
+! Результаты отдельных запусков могут отличаться из-за случайного появления брака и переделки деталей !
